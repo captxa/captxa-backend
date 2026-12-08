@@ -9,6 +9,16 @@ filtering.
 Zero-heap-allocation hot path. Sub-millisecond puzzle generation.
 Designed for 50k+ concurrent validations per second per core.
 
+
+[Screencast From 2026-12-02 20-16-07.webm](https://github.com/user-attachments/assets/d7763c29-0ee3-423a-946d-c638b9bcb153)
+
+
+
+[Screencast From 2026-12-02 20-35-39.webm](https://github.com/user-attachments/assets/3d01c300-a31c-410f-8643-ecf982aaecae)
+
+
+
+
 **Recommended hosting: Debian Linux server.**
 
 ---
